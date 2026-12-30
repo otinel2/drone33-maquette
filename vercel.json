@@ -1,0 +1,48 @@
+{
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "vercel/drone33-maquette",
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/services/cartographie-mesures/",
+      "destination": "/services/cartographie-topographie/",
+      "permanent": false
+    },
+    {
+      "source": "/services/architecture-immobilier/",
+      "destination": "/metiers/immobilier-architecte-lotisseur/",
+      "permanent": false
+    },
+    {
+      "source": "/services/agriculture-vignes/",
+      "destination": "/metiers/chateau-vignoble-agriculture/",
+      "permanent": false
+    },
+    {
+      "source": "/services/modelisation-3d-old/",
+      "destination": "/services/modelisation-3d/",
+      "permanent": false
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
+    }
+  ]
+}

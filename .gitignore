@@ -1,0 +1,9 @@
+node_modules/
+drone33.html
+drone33-apercu.html
+drone33-maquette.zip
+mail-drone33.md
+img/
+.vercel/
+.env*
+vercel/
